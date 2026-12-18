@@ -67,7 +67,7 @@ export default function Home() {
 
     <section className="section home-contact-section"><div className="wrap home-contact-panel glass">
       <div><p className="eyebrow">Start a conversation</p><h2 className="subhead serif">Your aircraft deserves<br/>meticulous care.</h2></div>
-      <div><p className="muted">Tell us about your aircraft and the service you have in mind.</p><Link className="button primary" href="/contact">Request a Quote</Link><p className="home-contact-links"><a href="tel:+13862129794">(386) 212-9794</a><span aria-hidden="true"> · </span><a href="mailto:Goforaircraft@gmail.com">Email GOFOR</a></p></div>
+      <div><p className="muted">Tell us about your aircraft and the service you have in mind.</p><Link className="button primary" href="/contact">Request a Quote</Link><p className="home-contact-links"><a href="tel:+13862129794">+1 (386) 212-9794</a> <span className="muted">· Lidia Forero · English / Spanish</span><span aria-hidden="true"> · </span><a href="mailto:Goforaircraft@gmail.com">Email GOFOR</a></p></div>
     </div></section>
   </main>;
 }
