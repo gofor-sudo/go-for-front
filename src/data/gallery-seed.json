@@ -1,0 +1,119 @@
+[
+  {
+    "id": "passenger-cabin",
+    "src": "/media/passenger-cabin.webp",
+    "category": "interior",
+    "alt": "Luxury aircraft passenger cabin before the flight deck",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 2,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "flight-deck",
+    "src": "/media/flight-deck.webp",
+    "category": "flight-deck",
+    "alt": "Aircraft flight deck and instrumentation",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 2,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "galley",
+    "src": "/media/galley.webp",
+    "category": "interior",
+    "alt": "Aircraft galley surfaces and finishes",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 2,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "aircraft-exterior",
+    "src": "/media/aircraft-exterior.webp",
+    "category": "exterior",
+    "alt": "White business aircraft exterior on ramp",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 3,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "airstair-before",
+    "src": "/media/airstair-before.webp",
+    "category": "airstairs",
+    "alt": "Aircraft airstair before cleaning",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 3,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "airstair-after",
+    "src": "/media/airstair-after.webp",
+    "category": "airstairs",
+    "alt": "Aircraft airstair after detailing",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 3,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "floor-care",
+    "src": "/media/floor-care.webp",
+    "category": "interior",
+    "alt": "GOFOR technician caring for aircraft cabin flooring",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 4,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "cabin-finishing",
+    "src": "/media/cabin-finishing.webp",
+    "category": "interior",
+    "alt": "Business aircraft passenger cabin with GOFOR finishing card",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 5,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "brightwork-polishing",
+    "src": "/media/brightwork-polishing.webp",
+    "category": "brightwork",
+    "alt": "Detailing technician polishing a metallic aircraft surface",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 5,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "technician-cabin",
+    "src": "/media/technician-cabin.webp",
+    "category": "interior",
+    "alt": "GOFOR technician vacuuming private aircraft cabin",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 7,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "cabin-completed",
+    "src": "/media/cabin-completed.webp",
+    "category": "interior",
+    "alt": "Clean business jet cabin with luxury seating",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 9,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "cabin-side",
+    "src": "/media/cabin-side.webp",
+    "category": "interior",
+    "alt": "Detailed cabin side panels and window finishes",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 10,
+    "usage": "review-before-publication"
+  },
+  {
+    "id": "lavatory-detail",
+    "src": "/media/lavatory-detail.webp",
+    "category": "interior",
+    "alt": "Aircraft lavatory finishing detail",
+    "source": "GOFOR_Corporate_Portfolio.pdf",
+    "sourcePage": 11,
+    "usage": "review-before-publication"
+  }
+]

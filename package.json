@@ -1,0 +1,31 @@
+{
+  "name": "gofor-aircraft-detailing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "test:e2e": "playwright test",
+    "media:prepare": "node scripts/prepare-media.mjs",
+    "media:review": "node scripts/review-server.mjs",
+    "media:inspect-videos": "swift scripts/inspect-videos.swift 'assets/source/GOFOR ' assets/processed",
+    "media:optimize-videos": "node scripts/optimize-approved-videos.mjs",
+    "media:contact-sheet": "node scripts/create-media-contact-sheet.mjs"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "sharp": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  }
+}

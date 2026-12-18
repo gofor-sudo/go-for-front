@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+assets/source/**
+assets/processed/**
+*.tsbuildinfo
+.env*
+!.env.example
+
+# Generated browser screenshots are retained as local QA artifacts

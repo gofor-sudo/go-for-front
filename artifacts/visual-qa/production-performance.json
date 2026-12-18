@@ -1,0 +1,9 @@
+{
+  "navigation": {
+    "responseStart": 6,
+    "domContentLoaded": 135,
+    "load": 184
+  },
+  "lcp": 168,
+  "heroCurrentSrc": "http://127.0.0.1:3100/_next/image?url=%2Fmedia%2Faircraft-exterior.webp&w=1920&q=75"
+}
